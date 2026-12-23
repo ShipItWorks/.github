@@ -3,7 +3,7 @@
   <img alt="ShipItWorks" src="https://raw.githubusercontent.com/ShipItWorks/.github/main/profile/shipitworks-lockup.svg" height="40">
 </picture>
 
-Software, shown as it really is. Built in Stoughton, Massachusetts.
+Security software for towns and small businesses. Made in Stoughton, Massachusetts.
 
 ## patchowner
 
@@ -11,8 +11,12 @@ Software, shown as it really is. Built in Stoughton, Massachusetts.
 
 - **See it:** [patchowner.com](https://patchowner.com), a live demo report
 - **Private by design:** your inventory is read on your own machine; nobody, including the author, receives a copy ([privacy](https://patchowner.com/privacy))
-- **Founding pilot:** 5 free seats for towns and small businesses, then $1,200 per organization per year
-- **Status:** release candidate · internal QA 87 of 100 (20 Nov 2026) · 787 tests passing · source private for now, public record in [patchowner](https://github.com/ShipItWorks/patchowner)
+- **Founding pilot:** free for the first five towns or small businesses, then $1,200 per organization per year
+- **Status:** release candidate. Source is private for now; the public record is in [patchowner](https://github.com/ShipItWorks/patchowner)
+
+## More from ShipItWorks
+
+Live now: [Graphsmith](https://graphsmith.dev), [AI Consumer Rights](https://aiconsumerrights.org), [Plainspoken](https://plainspoken.site) and [PocketSec](https://pocketsec.app). See [all the products](https://shipitworks.com/lab/).
 
 ## Contact
 
